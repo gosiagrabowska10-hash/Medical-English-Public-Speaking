@@ -113,7 +113,7 @@ export const L02: LessonSpec = {
     phrase_practice:
       "Write your opening using two or three of these expressions, then write one recap sentence for each section of your talk. Say all of them aloud, standing, at your normal presentation volume.",
     demonstration:
-      "The instructor video demonstrates the four-in, six-out breathing pattern, then delivers the orthopaedic opening twice: first rushed and without pauses, then as rehearsed. It ends with a staged “blank” and the three-step recovery.",
+      "The instructor video for this lesson has not yet been recorded. It will demonstrate the four-in, six-out breathing pattern, then deliver the orthopaedic opening twice: first rushed and without pauses, then as rehearsed. It will end with a staged “blank” and the three-step recovery.",
     mistakes: [
       { mistake: "Editing slides in the final hour", correction: "Finish the day before; use the final hour for technical checks and your routine." },
       { mistake: "Trying to suppress all signs of nervousness", correction: "Reappraise the sensation as energy and regulate it with slow breathing." },

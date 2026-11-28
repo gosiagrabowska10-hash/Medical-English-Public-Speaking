@@ -110,7 +110,7 @@ export const L08: LessonSpec = {
     phrase_practice:
       "Choose the most important minute of your next talk. Mark every sentence ending with ↘ or ↗, insert one list with rise–rise–fall, and one sentence where you deliberately slow down and lower your pitch. Record it from across the room and listen for the last word of each sentence.",
     demonstration:
-      "The instructor video shows one key-result sentence delivered three ways — monotone, exaggerated and purposeful — followed by the same passage recorded from the back of a lecture theatre with and without breath support. It ends with a two-minute voice warm-up you can follow.",
+      "The instructor video for this lesson has not yet been recorded. It will show one key-result sentence delivered three ways — monotone, exaggerated and purposeful — followed by the same passage recorded from the back of a lecture theatre with and without breath support. It will end with a two-minute voice warm-up you can follow.",
     mistakes: [
       { mistake: "Letting the voice fade at the end of sentences", correction: "Breathe at each pause and aim the final word at the back wall." },
       { mistake: "Rising intonation on findings and conclusions", correction: "Use a clear fall (↘) on statements you stand behind; keep rises for questions and unfinished lists." },

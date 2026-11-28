@@ -107,7 +107,7 @@ export const L09: LessonSpec = {
     phrase_practice:
       "Pair each expression with its movement: enumerating fingers for “three things”, two hands for a contrast, a step back for “Let’s take a step back”, a turn to the camera for “For those joining online”. Rehearse three of them standing, as part of your own talk, and record them on video.",
     demonstration:
-      "The instructor video shows the same two-minute excerpt three times: behind the lectern with no movement; with distracting habits; and with a grounded stance, sectioned eye contact, enumerating and contrasting gestures and a still delivery of the key message. A short online segment demonstrates camera height, framing and looking into the lens.",
+      "The instructor video for this lesson has not yet been recorded. It will show the same two-minute excerpt three times: behind the lectern with no movement; with distracting habits; and with a grounded stance, sectioned eye contact, enumerating and contrasting gestures and a still delivery of the key message. A short online segment will demonstrate camera height, framing and looking into the lens.",
     mistakes: [
       { mistake: "Starting to speak while still walking or looking at the laptop", correction: "Arrive, stand, look up and breathe before the first word." },
       { mistake: "Reading the slides with your back to the audience", correction: "Stand beside the screen; look, turn back, then speak." },

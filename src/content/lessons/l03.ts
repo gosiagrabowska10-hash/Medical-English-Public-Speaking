@@ -105,7 +105,7 @@ export const L03: LessonSpec = {
     phrase_practice:
       "Write a 60-second self-introduction for a congress session using three of these expressions: one to introduce your work, one to hedge a finding, and one to state a limitation. Record it and check that your hedges sit exactly where the uncertainty lies.",
     demonstration:
-      "The instructor video shows the same speaker giving two self-introductions: one generic and one built around three chosen words. It then presents the research fellow’s results statement in its first and revised versions.",
+      "The instructor video for this lesson has not yet been recorded. It will show the same speaker giving two self-introductions: one generic and one built around three chosen words. It will then present the research fellow’s results statement in its first and revised versions.",
     mistakes: [
       { mistake: "Copying the style of a speaker whose personality is very different from yours", correction: "Choose three words that describe the best version of your own style." },
       { mistake: "Setting goals that cannot be observed", correction: "Describe behaviour you could see in a recording, such as pauses, pace or openings." },

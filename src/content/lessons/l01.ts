@@ -102,7 +102,7 @@ export const L01: LessonSpec = {
     phrase_practice:
       "Choose three expressions for your next talk: one for the opening, one for repair and one for questions. Write them on your speaker notes, not on the slides, and rehearse each one aloud in a full sentence about your own topic until it comes out without effort.",
     demonstration:
-      "The instructor video shows the two openings from the congress example delivered back to back, then a short Q&A in which a fast question is clarified with the phrases from this lesson. Watch for where the speaker pauses, how the first sentence states a purpose, and how a key term is said slowly the first time it appears.",
+      "The instructor video for this lesson has not yet been recorded. It will show the two openings from the congress example delivered back to back, then a short Q&A in which a fast question is clarified with the phrases from this lesson. When it is available, watch for where the speaker pauses, how the first sentence states a purpose, and how a key term is said slowly the first time it appears.",
     mistakes: [
       { mistake: "Apologising for your English at the start", correction: "State context, purpose and route; if needed, add “Please stop me if anything is unclear.”" },
       { mistake: "Writing a word-for-word script and reading it under pressure", correction: "Script only the opening, transitions and critical sentences; speak the rest from key phrases." },
