@@ -1,0 +1,156 @@
+[
+ {
+  "vp": "mobile",
+  "path": "/",
+  "lcp": 348,
+  "cls": 0,
+  "dcl": 277,
+  "overflow": false,
+  "reqs": 26,
+  "kb": 1204,
+  "axe": null
+ },
+ {
+  "vp": "mobile",
+  "path": "/curriculum",
+  "lcp": 112,
+  "cls": 0,
+  "dcl": 83,
+  "overflow": false,
+  "reqs": 27,
+  "kb": 1188,
+  "axe": null
+ },
+ {
+  "vp": "mobile",
+  "path": "/pricing",
+  "lcp": 148,
+  "cls": 0,
+  "dcl": 89,
+  "overflow": false,
+  "reqs": 23,
+  "kb": 1097,
+  "axe": null
+ },
+ {
+  "vp": "mobile",
+  "path": "/about",
+  "lcp": 108,
+  "cls": 0,
+  "dcl": 80,
+  "overflow": false,
+  "reqs": 23,
+  "kb": 1083,
+  "axe": null
+ },
+ {
+  "vp": "mobile",
+  "path": "/faq",
+  "lcp": 176,
+  "cls": 0,
+  "dcl": 134,
+  "overflow": false,
+  "reqs": 23,
+  "kb": 1084,
+  "axe": null
+ },
+ {
+  "vp": "mobile",
+  "path": "/blog/how-to-present-research-at-an-international-medical-conference",
+  "lcp": 164,
+  "cls": 0,
+  "dcl": 70,
+  "overflow": false,
+  "reqs": 24,
+  "kb": 1072,
+  "axe": null
+ },
+ {
+  "vp": "mobile",
+  "path": "/contact",
+  "lcp": 100,
+  "cls": 0,
+  "dcl": 128,
+  "overflow": false,
+  "reqs": 23,
+  "kb": 1049,
+  "axe": null
+ },
+ {
+  "vp": "desktop",
+  "path": "/",
+  "lcp": 240,
+  "cls": 0,
+  "dcl": 171,
+  "overflow": false,
+  "reqs": 38,
+  "kb": 1336,
+  "axe": []
+ },
+ {
+  "vp": "desktop",
+  "path": "/curriculum",
+  "lcp": 156,
+  "cls": 0,
+  "dcl": 79,
+  "overflow": false,
+  "reqs": 38,
+  "kb": 1300,
+  "axe": []
+ },
+ {
+  "vp": "desktop",
+  "path": "/pricing",
+  "lcp": 176,
+  "cls": 0,
+  "dcl": 149,
+  "overflow": false,
+  "reqs": 38,
+  "kb": 1281,
+  "axe": []
+ },
+ {
+  "vp": "desktop",
+  "path": "/about",
+  "lcp": 172,
+  "cls": 0,
+  "dcl": 148,
+  "overflow": false,
+  "reqs": 38,
+  "kb": 1271,
+  "axe": []
+ },
+ {
+  "vp": "desktop",
+  "path": "/faq",
+  "lcp": 132,
+  "cls": 0,
+  "dcl": 123,
+  "overflow": false,
+  "reqs": 39,
+  "kb": 1288,
+  "axe": []
+ },
+ {
+  "vp": "desktop",
+  "path": "/blog/how-to-present-research-at-an-international-medical-conference",
+  "lcp": 140,
+  "cls": 0,
+  "dcl": 130,
+  "overflow": false,
+  "reqs": 41,
+  "kb": 1292,
+  "axe": []
+ },
+ {
+  "vp": "desktop",
+  "path": "/contact",
+  "lcp": 96,
+  "cls": 0,
+  "dcl": 112,
+  "overflow": false,
+  "reqs": 42,
+  "kb": 1282,
+  "axe": []
+ }
+]

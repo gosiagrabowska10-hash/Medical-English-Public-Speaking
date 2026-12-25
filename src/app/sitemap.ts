@@ -24,6 +24,6 @@ const pages: { path: string; priority: number; freq: "weekly" | "monthly" | "yea
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map((p) => ({ url: `${site.url}${p.path === "/" ? "" : p.path}`, changeFrequency: p.freq, priority: p.priority })),
-    ...articles.map((a) => ({ url: `${site.url}/blog/${a.slug}`, lastModified: a.published, changeFrequency: "yearly" as const, priority: 0.6 })),
+    ...articles.map((a) => ({ url: `${site.url}/blog/${a.slug}`, lastModified: a.updated ?? a.published, changeFrequency: "yearly" as const, priority: 0.6 })),
   ];
 }

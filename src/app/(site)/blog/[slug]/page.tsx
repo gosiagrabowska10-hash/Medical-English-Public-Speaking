@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   const a = articles.find((x) => x.slug === slug);
   if (!a) return {};
   const m = pageMetadata({ title: a.title, description: a.description, path: `/blog/${a.slug}` });
-  return { ...m, openGraph: { ...m.openGraph, type: "article", publishedTime: a.published } };
+  return { ...m, openGraph: { ...m.openGraph, type: "article", publishedTime: a.published, modifiedTime: a.updated ?? a.published } };
 }
 
 export default async function ArticlePage({ params }: PageProps<"/blog/[slug]">) {
@@ -36,6 +36,8 @@ export default async function ArticlePage({ params }: PageProps<"/blog/[slug]">)
           headline: a.title,
           description: a.description,
           datePublished: a.published,
+          dateModified: a.updated ?? a.published,
+          image: `${site.url}/opengraph-image`,
           author: { "@type": "Organization", name: site.name },
           publisher: { "@type": "Organization", name: site.name },
           mainEntityOfPage: `${site.url}/blog/${a.slug}`,

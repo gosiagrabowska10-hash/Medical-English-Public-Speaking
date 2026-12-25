@@ -3,8 +3,8 @@ import { site } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: "*", allow: "/", disallow: ["/preview/", "/app/", "/staff/", "/api/", "/login", "/register", "/design-system", "/verify/"] }],
+    // /login and /register stay crawlable so that crawlers can read their noindex rule.
+    rules: [{ userAgent: "*", allow: "/", disallow: ["/preview/", "/app/", "/staff/", "/api/", "/design-system", "/verify/"] }],
     sitemap: `${site.url}/sitemap.xml`,
-    host: site.url,
   };
 }

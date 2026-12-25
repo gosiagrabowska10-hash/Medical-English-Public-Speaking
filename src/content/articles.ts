@@ -10,6 +10,7 @@ export type Article = {
   description: string;
   category: string;
   published: string; // ISO date
+  updated?: string; // ISO date of the last substantive revision
   readingMinutes: number;
   author: string;
   body: Block[];
