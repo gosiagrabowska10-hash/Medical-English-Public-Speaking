@@ -10,7 +10,7 @@ Owner decision: the recommendations in `DECYZJE_WLASCICIELA_B1-B8_pl.md` are acc
 |---|---|---|---|
 | B-1 | (a) Keep the tagline and programme name | "Your Expertise Deserves to Be Heard." and "Medical Public Speaking Professional Programme" stay | None now; the brief's tagline is not adopted |
 | B-2 | (a) Public speaking only | No clinical or patient communication, no live institutional workshops, no AI simulation; keyword cluster K9 is out of scope | G-01 wording without AI, instructors or live sessions |
-| B-3 | (a) Different buyers and searches for the Academy and Doctor Speaker Lab | Open issue found the same day; **resolved by topic** (below) | Academy topics T1–T6; additions P1–P3 and two existing articles need approval |
+| B-3 | (a) Different buyers and searches for the Academy and Doctor Speaker Lab | Open issue found the same day; **resolved by topic** (below) | Academy topics T1–T6 and additions P1–P3 (approved the same day); the two existing articles need approval |
 | B-4 | (b) EU analytics tool without cookies at the start; GA4 only before the first paid campaign | Tool not chosen yet | Shortlist with current prices; adviser on consent (PC-02) |
 | B-5 | (b) Marketing e-mail platform, data stored in the EU | Platform not chosen yet | Shortlist; adviser (PC-03, PC-04) |
 | B-6 | (b) Institutional offer later (after 36/36 and a data processing agreement template) | Until then one line on the contact page | Part of G-01 wording |
@@ -66,9 +66,11 @@ Owner decision: **option 2, split by topic.** Doctor Speaker Lab keeps the 14 to
 | T5 | Leadership communication and persuasion | L26 | Not approved | No guide on it |
 | T6 | Deliberate rehearsal | L27 | Not approved | No guide on it, but every guide has a short rehearsal step: the Academy's guide must go deeper (a practice method), not repeat those steps |
 
-### Proposed additions (need Owner approval)
+### Additions (Owner decision, 25 December 2026: approved)
 
 Checked the same way: no Doctor Speaker Lab guide is about these topics.
+
+Approving a topic does not approve lesson content. A guide on P2 or P3 still waits until its lessons (L13, L14, L19) are approved; each guide still needs Owner approval.
 
 | ID | Topic | Source lessons | Lesson approval today [R] | Note |
 |---|---|---|---|---|
@@ -97,3 +99,5 @@ The following are rebuilt for the topic split:
 - `EMAIL_NURTURE_SEQUENCES.md`;
 - the benchmark prompts;
 - the advertising themes.
+
+After the approval of P1–P3, the conditions "only if approved" were removed from these documents.

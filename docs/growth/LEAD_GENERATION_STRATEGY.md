@@ -22,7 +22,7 @@ Only from **approved lessons** (L01–L03 and L07–L10 [R], subject to re-appro
 |---|---|---|---|---|
 | **Presence plan for your next talk** | 1-page PDF | L09 | I-1, I-2, I-3 | Practical before any talk; Academy topic T1 |
 | **Speaker identity worksheet** | 1-page PDF | L03 | I-2, I-3 | Personal and reusable; Academy topic T2 |
-| **Voice warm-up and projection card** | 1-page PDF | L08 | I-1, I-3 | Only if addition P1 is approved |
+| **Voice warm-up and projection card** | 1-page PDF | L08 | I-1, I-3 | Academy topic P1 (approved 25 Dec 2026) |
 | Waitlist only | Sign-up | — | All | For readers who want news of the programme |
 
 Later, once lessons are approved: abstract-to-script worksheet (L06), media interview preparation sheet (L23), rehearsal plan (L27).

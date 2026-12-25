@@ -20,7 +20,7 @@ Trigger: confirmed sign-up with marketing consent. Five e-mails over about three
 | A1 | 0 | Your [resource name], and what comes next | Deliver; set expectations | — | Download the resource |
 | A2 | 3 | Rehearse your entrance, not only your first sentence | Value | L09 body language and presence (T1) | Read the guide |
 | A3 | 7 | Three words for the speaker you want to be | Value | L03 speaker identity (T2) | Try the worksheet |
-| A4 | 12 | Being heard at the back of the room | Value | L08 voice (P1; **only if approved**, otherwise skip) | Read the guide |
+| A4 | 12 | Being heard at the back of the room | Value | L08 voice (P1) | Read the guide |
 | A5 | 19 | What the programme covers, and when it opens | Honest product information | Curriculum (approved facts only) | Stay on the waitlist (no action needed) |
 
 After A5: monthly newsletter (section C).
@@ -36,7 +36,7 @@ Trigger: talk date within 3 months. Timed backwards from the talk month.
 | B1 | 8 weeks before | From your abstract to words you can say | L06 (T3; **only after approval**; until then L03) |
 | B2 | 6 weeks before | A rehearsal plan that builds the talk in parts | L27 (T6; **only after approval**; until then skip) |
 | B3 | 4 weeks before | Your presence plan: stance, eye contact, gestures | L09 (T1) |
-| B4 | 2 weeks before | Your voice in a large room | L08 (P1; **only if approved**, otherwise skip) |
+| B4 | 2 weeks before | Your voice in a large room | L08 (P1) |
 | B5 | 1 week before | Rehearse your entrance | L09 (T1) |
 | B6 | After the talk | How did it go? (reply to us) | — |
 

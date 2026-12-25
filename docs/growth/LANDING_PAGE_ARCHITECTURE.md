@@ -34,11 +34,11 @@ Academy topics only (B-3, split by topic). From `KEYWORD_RESEARCH.csv`; volumes 
 
 | Cluster | Pillar page (working title) | Topics | Source lessons | Lesson approval today [R] |
 |---|---|---|---|---|
-| A1 Presence | Presence at the lectern | T1; P1 if approved | L09; L08 | Approved 1 Dec (re-approval after alignment) |
+| A1 Presence | Presence at the lectern | T1, P1 | L09; L08 | Approved 1 Dec (re-approval after alignment) |
 | A2 Speaker development | Developing as a medical speaker | T2, T6 | L03; L27 | L03 approved; L27 not |
-| A3 From paper to talk | From paper to talk | T3; P2 if approved | L06; L13, L14 | L06 awaiting review; L13–L14 not |
+| A3 From paper to talk | From paper to talk | T3, P2 | L06; L13, L14 | L06 awaiting review; L13–L14 not |
 | A4 Media and the public | Doctors in the media | T4 | L23, L24 | Not approved |
-| A5 Leadership and congress roles | Leading and persuading as a clinician | T5; P3 if approved | L26; L19 | Not approved |
+| A5 Leadership and congress roles | Leading and persuading as a clinician | T5, P3 | L26; L19 | Not approved |
 
 **Rule:** a guide may only draw on approved lessons. Clusters whose lessons are not approved wait.
 

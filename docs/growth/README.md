@@ -16,7 +16,7 @@ All 18 exist. **All are drafts for Owner review; none is approved.** The Owner d
 
 | # | File | Status | Still needs |
 |---|---|---|---|
-| 1 | `GLOBAL_GROWTH_STRATEGY.md` | Draft | Approval of additions P1–P3 |
+| 1 | `GLOBAL_GROWTH_STRATEGY.md` | Draft | Lesson approvals per topic |
 | 2 | `SEO_AUDIT.md` | Baseline | Re-crawl after the patch and G-01 |
 | 3 | `KEYWORD_RESEARCH.csv` | Intent map; Academy clusters A1–A5 added, Doctor Speaker Lab topics marked (B-3) | Volumes from Keyword Planner, Search Console and Bing |
 | 4 | `AI_SEARCH_DISCOVERABILITY.md` | Baseline and plan | — (B-7 A decided) |
@@ -29,7 +29,7 @@ All 18 exist. **All are drafts for Owner review; none is approved.** The Owner d
 | 11 | `EMAIL_NURTURE_SEQUENCES.md` | Draft outlines | E-mail platform; approved lessons; sender details |
 | 12 | `PAID_ADVERTISING_STRATEGY.md` | Plan only | Sales gate 36/36; budget approval |
 | 13 | `AD_POLICY_COMPLIANCE_REGISTER.md` | Working register | LinkedIn and Meta pages read directly before use |
-| 14 | `CONTENT_CALENDAR_12_MONTHS.csv` | Draft plan, Academy topics only | Lesson approvals; additions P1–P3 |
+| 14 | `CONTENT_CALENDAR_12_MONTHS.csv` | Draft plan, Academy topics only | Lesson approvals |
 | 15 | `ANALYTICS_AND_ATTRIBUTION.md` | Draft | Analytics tool choice; adviser (PC-02) |
 | 16 | `INTERNATIONAL_EXPANSION_PLAN.md` | Framework | Data; adviser answers per market |
 | 17 | `GROWTH_KPI_DASHBOARD_SPEC.md` | Specification | 4 weeks of real data for targets |
