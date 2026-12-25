@@ -10,14 +10,14 @@ Owner decision: the recommendations in `DECYZJE_WLASCICIELA_B1-B8_pl.md` are acc
 |---|---|---|---|
 | B-1 | (a) Keep the tagline and programme name | "Your Expertise Deserves to Be Heard." and "Medical Public Speaking Professional Programme" stay | None now; the brief's tagline is not adopted |
 | B-2 | (a) Public speaking only | No clinical or patient communication, no live institutional workshops, no AI simulation; keyword cluster K9 is out of scope | G-01 wording without AI, instructors or live sessions |
-| B-3 | (a) Different buyers and searches for the Academy and Doctor Speaker Lab | See the **open issue** below | Revised split needed before any content work |
+| B-3 | (a) Different buyers and searches for the Academy and Doctor Speaker Lab | Open issue found the same day; **resolved by topic** (below) | Academy topics T1–T6; additions P1–P3 and two existing articles need approval |
 | B-4 | (b) EU analytics tool without cookies at the start; GA4 only before the first paid campaign | Tool not chosen yet | Shortlist with current prices; adviser on consent (PC-02) |
 | B-5 | (b) Marketing e-mail platform, data stored in the EU | Platform not chosen yet | Shortlist; adviser (PC-03, PC-04) |
 | B-6 | (b) Institutional offer later (after 36/36 and a data processing agreement template) | Until then one line on the contact page | Part of G-01 wording |
 | B-7 | A: open crawler policy | Search and training crawlers allowed; private areas stay disallowed; Search generative AI control stays on "Include" | The current `robots.ts` (with the technical patch) already implements this; no further change |
 | B-8 | (b) Branch with the technical patch and the `docs/growth/` folder | Branch `growth/technical-fixes`; no merge to `main` without a separate decision | G-01 and G-08 in the repository need a separate approval (B-8 c) |
 
-## Open issue: B-3 and the Doctor Speaker Lab guides
+## Issue found: B-3 and the Doctor Speaker Lab guides
 
 Found on 25 December 2026, after the decision.
 
@@ -49,6 +49,51 @@ Found on 25 December 2026, after the decision.
 2. **Split by topic within the same audience.** Doctor Speaker Lab keeps its 14 topics. The Academy writes only on topics not covered there: body language, speaker identity, turning an abstract into a spoken script, media interviews and podcasts, leadership communication and deliberate rehearsal.
 3. **One brand (B-3 b)** or **pause one product (B-3 c).**
 
-**Until the Owner decides:**
-- `CONTENT_CALENDAR_12_MONTHS.csv` and the cluster plan in `LANDING_PAGE_ARCHITECTURE.md` are **on hold**;
-- the technical patch and the true-facts work (G-01) are not affected.
+**Resolved later the same day:** option 2 (see below).
+
+## 25 December 2026 (later): B-3 resolved by topic
+
+Owner decision: **option 2, split by topic.** Doctor Speaker Lab keeps the 14 topics of its approved guides. The Academy writes only on topics those guides do not cover.
+
+### Academy topics (decided)
+
+| ID | Topic | Source lessons | Lesson approval today [R] | Check against the Doctor Speaker Lab guides (25 Dec 2026) |
+|---|---|---|---|---|
+| T1 | Body language and presence | L09 | Approved 1 Dec (re-approval after alignment) | No guide on it; "posture" appears once in guide 11. L09 also has a section on online presence: guide 13 covers online and hybrid sessions, so the Academy guide keeps to the room |
+| T2 | Speaker identity | L03 | Approved 1 Dec (re-approval after alignment) | No guide on it |
+| T3 | Turning an abstract into a spoken script | L06 | Awaiting review | No guide on it; guide 04 mentions abstracts once |
+| T4 | Media interviews and podcasts | L23, L24 | Not approved | No guide on it |
+| T5 | Leadership communication and persuasion | L26 | Not approved | No guide on it |
+| T6 | Deliberate rehearsal | L27 | Not approved | No guide on it, but every guide has a short rehearsal step: the Academy's guide must go deeper (a practice method), not repeat those steps |
+
+### Proposed additions (need Owner approval)
+
+Checked the same way: no Doctor Speaker Lab guide is about these topics.
+
+| ID | Topic | Source lessons | Lesson approval today [R] | Note |
+|---|---|---|---|---|
+| P1 | Voice projection and vocal variety | L08 | Approved 1 Dec (re-approval after alignment) | Guide 11 has a short warm-up step; projection and vocal variety are not covered |
+| P2 | Storytelling and ethical case narratives | L13, L14 | Not approved | Some guides mention "the story" of the data; none teaches storytelling or case narratives |
+| P3 | Chairing a session and networking at congresses | L19 | Not approved | Guides mention the session chair only when answering questions |
+
+Not proposed: teaching and interactive lecturing (L25). Guide 09 already covers adapting a talk for grand rounds and teaching sessions.
+
+### Remaining overlaps (need Owner decision)
+
+1. **The Academy's two existing articles** overlap Doctor Speaker Lab guides:
+   - "How to present research at an international medical conference" overlaps guide 02;
+   - "Intelligibility, not accent" overlaps guide 08.
+
+   Neither site is live, so nothing competes yet. **Recommendation:** before the Academy launches, replace the two articles with the first Academy guides (T1, T2). This is a repository content change and needs the same approval as G-01 (B-8 c).
+2. **Course-intent searches** (for example "public speaking course for doctors") will be contested by both brands' programme pages. This cannot be avoided while both sell a course. Each programme page should lead with its own angle: Doctor Speaker Lab with pronunciation and everyday practice, the Academy with presence, media and leadership.
+
+### Effect on the documents
+
+The following are rebuilt for the topic split:
+- `CONTENT_CALENDAR_12_MONTHS.csv`;
+- `KEYWORD_RESEARCH.csv`: Academy clusters A1–A5; former clusters marked as Doctor Speaker Lab topics;
+- the clusters in `LANDING_PAGE_ARCHITECTURE.md`;
+- the lead magnets in `LEAD_GENERATION_STRATEGY.md`;
+- `EMAIL_NURTURE_SEQUENCES.md`;
+- the benchmark prompts;
+- the advertising themes.

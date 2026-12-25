@@ -284,6 +284,8 @@ Detail and sources are in `COMPETITOR_ANALYSIS.md`. All [W], from search summari
 
 The full map is in `KEYWORD_RESEARCH.csv`.
 
+**Update, 25 Dec 2026 (B-3, split by topic):** the topics of ranks 1, 2, 3 and 7, and parts of 5 and 6, are covered by approved Doctor Speaker Lab guides. The Academy's own topics are listed in `DECISIONS_LOG.md` (T1–T6). The table below is the original baseline.
+
 - **No volumes were measured.** Ranking uses: fit with the decided curriculum × difference from competitors × likely buying intent × evidence the Academy can provide.
 - **Volumes must come from** Google Keyword Planner, Search Console and Bing Webmaster Tools once accounts exist.
 
@@ -356,8 +358,8 @@ These are hypotheses: there is **no customer data yet**. Validate them through w
 | **G-07** | Measurement: consent-gated analytics, event plan, UTM capture into the waitlist, Search Console and Bing Webmaster Tools | Decisions on data, not guesses | Medium | B-4 (tool), domain, PC-02 | M | High | Tags loading before consent | Tag check before and after consent; test events |
 | **G-08** | Hide or rewrite out-of-scope pages (`/speaking-studio`, `/ai-teachers`, `/instructors`, `/founder`) until true | Removes thin and wrong pages | Low | B-2; repo permission | S | High | Losing pages the Owner wants later | Sitemap and `noindex` check |
 | **G-09** | Editorial standards page, author and reviewer model, references for articles | Authority (E-E-A-T) for a medical audience | Medium | A0 reviewer appointment (for names); Content Standard | M | High | Publishing names before consent | Page review; references resolve |
-| **G-10** | Content cluster 1: presenting research internationally (pillar plus 6–8 articles, from approved lessons only) | Main organic and AI-citation asset | Medium–high | G-01, G-09; approved lessons | L | High | Repeating unapproved lesson content | Owner approval per article; reference check |
-| **G-11** | Content cluster 2: presenting and Q&A in English as a second language | Differentiator | Medium–high | As G-10 | L | High | Drifting into "medical English course" intent | As G-10 |
+| **G-10** | Content cluster 1 (after B-3, 25 Dec: Academy cluster A1, presence; originally presenting research internationally) (pillar plus 6–8 articles, from approved lessons only) | Main organic and AI-citation asset | Medium–high | G-01, G-09; approved lessons | L | High | Repeating unapproved lesson content | Owner approval per article; reference check |
+| **G-11** | Content cluster 2 (after B-3, 25 Dec: Academy clusters A2–A5; originally presenting and Q&A in English as a second language) | Differentiator | Medium–high | As G-10 | L | High | Drifting into "medical English course" intent | As G-10 |
 | **G-12** | AI crawler policy in robots.txt (search vs training) | Control over AI use of content | Low | B-7 | S | Medium | Blocking AI search by mistake | Rendered robots.txt; Bing and Search Console tests |
 | **G-13** | Course JSON-LD corrections (workload, description, no Offer), `BreadcrumbList`, Article `dateModified` and author | Accurate rich data | Low | G-01 | S | Medium | None significant | Rich Results Test after launch |
 | **G-14** | Small fixes: `lang="en-GB"`, sitemap `lastmod`, robots for `/login` and `/register`, title lengths | Hygiene | Low | Repo permission | S | Low | None | Crawl comparison |
@@ -432,7 +434,7 @@ The ten sections the brief asks for, each item classified.
 
 ## 15. Owner decisions required
 
-**Decided on 25 December 2026:** B-1 (a), B-2 (a), B-3 (a), B-4 (b), B-5 (b), B-6 (b), B-7 A, B-8 (b). B-3 has an open issue: 14 Doctor Speaker Lab guides approved on 22 December cover the same topics. See `DECISIONS_LOG.md`.
+**Decided on 25 December 2026:** B-1 (a), B-2 (a), B-3 (a), B-4 (b), B-5 (b), B-6 (b), B-7 A, B-8 (b). B-3 was refined the same day: 14 Doctor Speaker Lab guides approved on 22 December cover several of the clusters below, so the Academy now writes only on other topics (split by topic). See `DECISIONS_LOG.md`.
 
 | ID | Decision | Options | Why it matters |
 |---|---|---|---|

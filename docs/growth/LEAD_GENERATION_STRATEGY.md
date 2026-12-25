@@ -20,12 +20,14 @@ Only from **approved lessons** (L01–L03 and L07–L10 [R], subject to re-appro
 
 | Offer | Format | Source lessons | Segment | Why it works |
 |---|---|---|---|---|
-| **Conference talk core-message worksheet** | 1-page PDF | L10 | I-1, I-2 | Directly useful before a deadline |
-| **Pace, pause and emphasis checklist** | 1-page PDF | L07, L08 | I-1, I-2 | Practical; links to the second-language theme |
-| **Before-the-talk nerves routine** | 1-page PDF | L02 | I-1, I-2 | Common worry; must stay non-clinical |
+| **Presence plan for your next talk** | 1-page PDF | L09 | I-1, I-2, I-3 | Practical before any talk; Academy topic T1 |
+| **Speaker identity worksheet** | 1-page PDF | L03 | I-2, I-3 | Personal and reusable; Academy topic T2 |
+| **Voice warm-up and projection card** | 1-page PDF | L08 | I-1, I-3 | Only if addition P1 is approved |
 | Waitlist only | Sign-up | — | All | For readers who want news of the programme |
 
-Later, once lessons are approved: Q&A framework (L20), 10-minute talk template (L17), poster and abstract checklist (L18).
+Later, once lessons are approved: abstract-to-script worksheet (L06), media interview preparation sheet (L23), rehearsal plan (L27).
+
+**Not offered by the Academy:** resources on the topics of the Doctor Speaker Lab guides, such as Q&A, talk structure, slides, nerves and pauses (B-3, split by topic).
 
 ---
 

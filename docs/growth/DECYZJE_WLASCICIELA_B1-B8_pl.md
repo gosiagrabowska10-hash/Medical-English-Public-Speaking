@@ -2,7 +2,7 @@
 
 **Stan:** decyzja właściciela z 25 grudnia 2026: **przyjęte rekomendacje** B-1 a, B-2 a, B-3 a, B-4 b, B-5 b, B-6 b, B-7 A, B-8 b. Zapis: `DECISIONS_LOG.md`.
 
-**Uwaga do B-3 (znaleziona po decyzji):** Doctor Speaker Lab ma 14 poradników zatwierdzonych 22 grudnia na te same tematy, które podział z B-3 (a) przypisał Akademii. Podział trzeba poprawić; opcje są w `DECISIONS_LOG.md`.
+**Uwaga do B-3 (znaleziona po decyzji):** Doctor Speaker Lab ma 14 poradników zatwierdzonych 22 grudnia na te same tematy, które podział z B-3 (a) przypisał Akademii. Podział trzeba było poprawić. **Rozstrzygnięcie tego samego dnia (decyzja właściciela): podział według tematów.** Akademia pisze tylko o tematach, których nie ma w poradnikach Doctor Speaker Lab. Szczegóły i lista tematów: `DECISIONS_LOG.md`.
 
 **Jak odpowiedzieć:** wystarczy krótko, np. „B-1: a, B-2: a, B-3: a, B-8: tak”. Każda decyzja zostanie zapisana z datą, a dopiero potem ruszą prace, które od niej zależą.
 

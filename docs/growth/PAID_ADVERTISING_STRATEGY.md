@@ -37,10 +37,12 @@ Before these gates: **no paid activity.** Organic work (guides, LinkedIn posts, 
 
 | Ad group | Example keywords (phrase match) | Landing page |
 |---|---|---|
-| Research talk | "present research at a conference", "10 minute conference presentation" | Pillar K1 or a matching ad page |
-| Q&A | "answer questions after a presentation" | Pillar K2 (once its lessons are approved) |
-| Second language | "presenting in English non-native speaker" | Pillar K3 |
+| Presence | "body language when presenting", "how to project your voice when presenting" | Pillar A1 |
+| Media | "media training for doctors", "media interview tips for doctors" | Pillar A4 (once its lessons are approved) |
+| From paper to talk | "turn an abstract into a presentation" | Pillar A3 (once its lessons are approved) |
 | Course intent | "presentation skills course for doctors", "public speaking course for doctors" | Programme page |
+
+**Topics left to Doctor Speaker Lab (B-3):** conference talk structure, Q&A, slides, posters, nerves, pauses and pronunciation. The Academy does not bid on these themes. Both brands' course-intent ads may still meet; review together before any campaign.
 
 **Negative keywords (starting list):** free, jobs, salary, OET, IELTS, PLAB, USMLE, "medical English test", "medical English exam", translation, interpreter, nursing exam, patient, symptoms, treatment.
 

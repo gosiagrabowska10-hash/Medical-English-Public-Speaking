@@ -83,8 +83,8 @@ All content drafts come from approved lessons or cited sources and are published
 | Task | Backlog | Output | Verification |
 |---|---|---|---|
 | Editorial standards page; author and reviewer model | G-09 | Draft | Owner approval; named people only with consent |
-| Cluster 1, presenting research internationally: pillar plus 3–5 guides | G-10 | Drafts | Reference check; Owner approval per piece |
-| Cluster 2, English as a second language and Q&A: pillar plus 3–5 guides | G-11 | Drafts | As above |
+| Academy cluster A1, presence (T1, and P1 if approved): pillar plus 2–3 guides | G-10 | Drafts | Reference check; Owner approval per piece |
+| Academy cluster A2, speaker development (T2): 1–2 guides; further clusters as their lessons are approved | G-11 | Drafts | As above |
 | Expand the two existing articles with references and dates | G-06 (SEO) | Drafts | As above |
 | First AI benchmark run, 4–6 weeks after indexing | G-15 | Dated log | Protocol followed |
 

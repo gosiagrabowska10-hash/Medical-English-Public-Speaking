@@ -6,7 +6,7 @@
 - Sent only to contacts who confirmed their address; marketing content only with marketing consent.
 - Sender identity and postal or contact details as the adviser requires: [[OWNER/adviser]].
 - One-click unsubscribe in every e-mail.
-- Content only from approved lessons (L01–L03, L07–L10 [R]); no invented statistics, testimonials or urgency.
+- Content only from approved lessons (L01–L03, L07–L10 [R]) and only on the Academy topics (B-3, split by topic: `DECISIONS_LOG.md`); no invented statistics, testimonials or urgency.
 - British English; plain text style; one call to action.
 
 ---
@@ -18,9 +18,9 @@ Trigger: confirmed sign-up with marketing consent. Five e-mails over about three
 | # | Day | Subject (draft) | Purpose | Content source | Call to action |
 |---|---|---|---|---|---|
 | A1 | 0 | Your [resource name], and what comes next | Deliver; set expectations | — | Download the resource |
-| A2 | 3 | The one sentence your audience should remember | Value | L10 core message | Read the guide |
-| A3 | 7 | Pausing is a skill, not a weakness | Value; second-language theme | L07 pace, pause and emphasis | Try the 2-minute exercise |
-| A4 | 12 | Nervous energy is not the enemy | Value | L02 | Read the guide |
+| A2 | 3 | Rehearse your entrance, not only your first sentence | Value | L09 body language and presence (T1) | Read the guide |
+| A3 | 7 | Three words for the speaker you want to be | Value | L03 speaker identity (T2) | Try the worksheet |
+| A4 | 12 | Being heard at the back of the room | Value | L08 voice (P1; **only if approved**, otherwise skip) | Read the guide |
 | A5 | 19 | What the programme covers, and when it opens | Honest product information | Curriculum (approved facts only) | Stay on the waitlist (no action needed) |
 
 After A5: monthly newsletter (section C).
@@ -33,12 +33,14 @@ Trigger: talk date within 3 months. Timed backwards from the talk month.
 
 | # | Timing | Subject (draft) | Content source |
 |---|---|---|---|
-| B1 | 8 weeks before | Start with the message, not the slides | L10 |
-| B2 | 6 weeks before | Who will be in the room? | L15 (**only after approval**; until then skip) |
-| B3 | 4 weeks before | Rehearse in parts, not only from start to finish | L27 (**only after approval**; until then L07) |
-| B4 | 2 weeks before | Pace, pauses and the key numbers | L07, L08 |
-| B5 | 1 week before | A calm routine for the day | L02 |
+| B1 | 8 weeks before | From your abstract to words you can say | L06 (T3; **only after approval**; until then L03) |
+| B2 | 6 weeks before | A rehearsal plan that builds the talk in parts | L27 (T6; **only after approval**; until then skip) |
+| B3 | 4 weeks before | Your presence plan: stance, eye contact, gestures | L09 (T1) |
+| B4 | 2 weeks before | Your voice in a large room | L08 (P1; **only if approved**, otherwise skip) |
+| B5 | 1 week before | Rehearse your entrance | L09 (T1) |
 | B6 | After the talk | How did it go? (reply to us) | — |
+
+Topics such as talk structure, Q&A, nerves and pauses are left to Doctor Speaker Lab (B-3).
 
 ---
 
@@ -67,19 +69,20 @@ Personal e-mails from the Owner, not automated sequences, until volume requires 
 
 ## Draft example: A2
 
-> **Subject:** The one sentence your audience should remember
+> **Subject:** Rehearse your entrance, not only your first sentence
 >
-> Before you open your slides, write one sentence: the finding and why it matters. Not the title of your study.
+> It is easy to rehearse what you will say and forget the first five seconds before you say it.
 >
-> Then check three things:
-> 1. Could a colleague from another specialty repeat it after the talk?
-> 2. Does every slide support it?
-> 3. Do your opening and closing both say it?
+> Next time you practise, start from your seat:
+> 1. Walk to the lectern.
+> 2. Find your stance.
+> 3. Look up at the room.
+> 4. Breathe, then speak.
 >
-> The full exercise is in our guide: [link].
+> Two or three rehearsals are usually enough to make it automatic. The full guide covers eye contact, gestures and how to use the space around the lectern: [link].
 >
 > [Sender name], The Medical Speaking Academy
 >
 > You are receiving this because you joined our waitlist. [Unsubscribe]
 
-Source: L10 "The Core Message" and the existing article on presenting research [V]. Final wording needs Owner approval.
+Source: L09 "Body Language and Presence", section "Stance and the first five seconds" [V]. Final wording needs Owner approval.

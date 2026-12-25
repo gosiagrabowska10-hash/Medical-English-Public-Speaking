@@ -1,6 +1,6 @@
 # Landing page architecture
 
-**Status:** draft for Owner review, 25 December 2026, prepared by Claude (AI). Based on Owner decisions B-1 (a), B-2 (a), B-3 (a) and B-6 (b) of 25 December 2026. **Section 2 (clusters) is on hold:** it overlaps 14 approved Doctor Speaker Lab guides (`DECISIONS_LOG.md`). **Proposal only: no page has been created or changed.**
+**Status:** draft for Owner review, 25 December 2026, prepared by Claude (AI). Based on Owner decisions B-1 (a), B-2 (a), B-3 (a) and B-6 (b) of 25 December 2026. **Section 2 was rebuilt for the topic split** of 25 December 2026 (`DECISIONS_LOG.md`). **Proposal only: no page has been created or changed.**
 
 ---
 
@@ -30,20 +30,19 @@
 
 ## 2. Clusters and pillars
 
-From `KEYWORD_RESEARCH.csv`. Volumes are not measured.
+Academy topics only (B-3, split by topic). From `KEYWORD_RESEARCH.csv`; volumes are not measured.
 
-| Cluster | Pillar page (working title) | Source lessons | Lesson approval today [R] |
-|---|---|---|---|
-| K1 Conference research talks | Presenting research at an international medical conference | L10, L17, L18 | L10 approved; L17–L18 not |
-| K2 Questions and answers | Answering questions after a medical presentation | L20–L22 | Not approved |
-| K3 English as a second language | Presenting in English as a second language | L01, L04–L07 | L01 and L07 approved; L04–L06 awaiting review |
-| K5 Teaching and leadership | Grand rounds and department talks | L25, L26 | Not approved |
-| K6 Media | Explaining research to the media and the public | L16, L23, L24 | Not approved |
-| K7 Speaking anxiety | Managing nerves before a conference talk | L01, L02 | Approved |
+| Cluster | Pillar page (working title) | Topics | Source lessons | Lesson approval today [R] |
+|---|---|---|---|---|
+| A1 Presence | Presence at the lectern | T1; P1 if approved | L09; L08 | Approved 1 Dec (re-approval after alignment) |
+| A2 Speaker development | Developing as a medical speaker | T2, T6 | L03; L27 | L03 approved; L27 not |
+| A3 From paper to talk | From paper to talk | T3; P2 if approved | L06; L13, L14 | L06 awaiting review; L13–L14 not |
+| A4 Media and the public | Doctors in the media | T4 | L23, L24 | Not approved |
+| A5 Leadership and congress roles | Leading and persuading as a clinician | T5; P3 if approved | L26; L19 | Not approved |
 
 **Rule:** a guide may only draw on approved lessons. Clusters whose lessons are not approved wait.
 
-**Not built:** K4 (course intent) is served by the home and programme pages, not by articles. K9 (clinical communication) only if B-2 changes.
+**Not built by the Academy:** the topics of the 14 Doctor Speaker Lab guides (conference talk structure, Q&A, slides, posters, nerves, pauses, pronunciation, grand rounds, online talks). Course intent (K4) is served by the home and programme pages. Clinical communication (K9) is out of scope (B-2 a).
 
 ---
 

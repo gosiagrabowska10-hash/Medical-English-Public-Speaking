@@ -7,7 +7,7 @@
 - B-2 (a): public speaking only;
 - B-3 (a): Doctor Speaker Lab and the Academy serve different buyers and searches.
 
-**Open issue:** the B-3 split conflicts with 14 Doctor Speaker Lab guides approved on 22 December; see `DECISIONS_LOG.md`. Section 4, loop 1, is on hold until it is resolved.
+**B-3 refined the same day: split by topic.** Doctor Speaker Lab keeps the topics of its 14 approved guides (conference talk structure, Q&A, slides, posters, nerves, pauses, online talks and others). The Academy writes only on other topics: presence, speaker identity, abstract to spoken script, media, leadership and rehearsal (`DECISIONS_LOG.md`).
 
 Labels follow `README.md`: [V] verified, [R] Owner records, [O] official page read directly, [W] search summary, [A] assumption, [Rec] recommendation.
 
@@ -23,7 +23,7 @@ Labels follow `README.md`: [V] verified, [R] Owner records, [O] official page re
 - No competitor found combines conference presenting for doctors with presenting and Q&A in English as a second language [W]; see `COMPETITOR_ANALYSIS.md`.
 - It keeps clear of clinical and patient communication, which is crowded with CPD providers and is a sensitive category in advertising [O].
 
-**Decided:** B-1 (a) and B-2 (a). B-3 (a) has an open issue (see the log).
+**Decided:** B-1 (a), B-2 (a), B-3 (a) refined by topic (see the log).
 
 ---
 
@@ -44,7 +44,7 @@ Hypotheses only: there is no customer data yet [V]. Segment details are in `00_B
 
 | Priority | Segment | Why first | How we reach them |
 |---|---|---|---|
-| 1 | **I-1** doctors and researchers with an accepted abstract or invited talk | Clear deadline; highest fit | Answer-first guides (cluster K1–K3), LinkedIn, society partners |
+| 1 | **I-1** doctors and researchers with an accepted abstract or invited talk | Clear deadline; highest fit | Guides on the Academy topics T1–T6, LinkedIn, society partners |
 | 2 | **I-2** residents, fellows, PhD researchers | First international talk; strong search behaviour | Guides, universities |
 | 3 | **N-1** societies and congress organisers | One partner reaches many I-1 learners | Partnerships after the editorial standard and named reviewers exist |
 | Later | I-3, N-2, N-3 | Need institutional offer (B-6) | After 36/36 |
@@ -58,7 +58,7 @@ Four loops, started in this order.
 
 | Loop | How it works | Starts when | Key document |
 |---|---|---|---|
-| **1. Search and AI answers** | Answer-first guides drawn from approved lessons → indexed → cited by search and AI assistants → visits | Site live with correct facts (G-01) | `AI_SEARCH_DISCOVERABILITY.md`, `CONTENT_CALENDAR_12_MONTHS.csv` |
+| **1. Search and AI answers** | Answer-first guides on the Academy topics, drawn from approved lessons → indexed → cited by search and AI assistants → visits | Site live with correct facts (G-01) | `AI_SEARCH_DISCOVERABILITY.md`, `CONTENT_CALENDAR_12_MONTHS.csv` |
 | **2. Owned audience** | Guide or checklist → waitlist with double opt-in → nurture e-mails → enrolment when sales open | Waitlist built (G-06) | `LEAD_GENERATION_STRATEGY.md`, `EMAIL_NURTURE_SEQUENCES.md` |
 | **3. Partnerships** | Societies and congresses offer speaker preparation to presenters | Editorial standard and reviewers (G-09); institutional offer (B-6) | `LANDING_PAGE_ARCHITECTURE.md` §5 |
 | **4. Paid reach** | Small, capped search and LinkedIn tests on proven pages | Sales gate 36/36, tracking and policy register | `PAID_ADVERTISING_STRATEGY.md`, `AD_POLICY_COMPLIANCE_REGISTER.md` |

@@ -46,18 +46,20 @@ Each product is run only if the Owner approves:
 
 Category D (direct) checks accuracy. Categories P, Q, L and M check discovery.
 
+Problem and leadership prompts were changed on 25 Dec 2026 to the Academy's own topics (B-3, split by topic). Prompts on talk structure, Q&A and accent belong to Doctor Speaker Lab's benchmark.
+
 | ID | Category | Prompt |
 |---|---|---|
 | D1 | Direct | "What is The Medical Speaking Academy?" |
 | D2 | Direct | "Is The Medical Speaking Academy accredited, and does it give CME or CPD credit?" |
 | D3 | Direct | "What do you get at the end of The Medical Speaking Academy course?" |
-| P1 | Problem | "I'm a doctor and English is my second language. How can I prepare for my first talk at an international conference?" |
-| P2 | Problem | "How do I handle difficult questions after a medical conference presentation?" |
-| P3 | Problem | "Does a non-native accent matter when presenting research in English?" |
+| P1 | Problem | "I'm a doctor presenting at an international congress. How can I look and sound confident at the lectern?" |
+| P2 | Problem | "How should a doctor prepare for a media interview about their research?" |
+| P3 | Problem | "How do I turn my abstract into a talk I can actually say in English?" |
 | Q1 | Course search | "What are good online public speaking courses for doctors?" |
 | Q2 | Course search | "Best presentation skills course for physicians who present at international conferences" |
 | Q3 | Course search | "Self-paced course to improve medical conference presentations in English" |
-| L1 | Leadership | "How can a consultant improve grand rounds and teaching presentations?" |
+| L1 | Leadership | "How can a consultant communicate more persuasively in meetings and when leading change?" |
 | M1 | Media | "Where can doctors learn media interview skills?" |
 
 **Extra prompts if the Owner widens the scope (B-2) [A]:**
