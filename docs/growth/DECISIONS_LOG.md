@@ -10,7 +10,7 @@ Owner decision: the recommendations in `DECYZJE_WLASCICIELA_B1-B8_pl.md` are acc
 |---|---|---|---|
 | B-1 | (a) Keep the tagline and programme name | "Your Expertise Deserves to Be Heard." and "Medical Public Speaking Professional Programme" stay | None now; the brief's tagline is not adopted |
 | B-2 | (a) Public speaking only | No clinical or patient communication, no live institutional workshops, no AI simulation; keyword cluster K9 is out of scope | G-01 wording without AI, instructors or live sessions |
-| B-3 | (a) Different buyers and searches for the Academy and Doctor Speaker Lab | Open issue found the same day; **resolved by topic** (below) | Academy topics T1–T6 and additions P1–P3 (approved the same day); the two existing articles need approval |
+| B-3 | (a) Different buyers and searches for the Academy and Doctor Speaker Lab | Open issue found the same day; **resolved by topic** (below) | Academy topics T1–T6 and additions P1–P3 (approved the same day); the two existing articles replaced on the branch by T1 and T2 drafts |
 | B-4 | (b) EU analytics tool without cookies at the start; GA4 only before the first paid campaign | Tool not chosen yet | Shortlist with current prices; adviser on consent (PC-02) |
 | B-5 | (b) Marketing e-mail platform, data stored in the EU | Platform not chosen yet | Shortlist; adviser (PC-03, PC-04) |
 | B-6 | (b) Institutional offer later (after 36/36 and a data processing agreement template) | Until then one line on the contact page | Part of G-01 wording |
@@ -86,7 +86,13 @@ Not proposed: teaching and interactive lecturing (L25). Guide 09 already covers 
    - "How to present research at an international medical conference" overlaps guide 02;
    - "Intelligibility, not accent" overlaps guide 08.
 
-   Neither site is live, so nothing competes yet. **Recommendation:** before the Academy launches, replace the two articles with the first Academy guides (T1, T2). This is a repository content change and needs the same approval as G-01 (B-8 c).
+   Neither site is live, so nothing competes yet. **Owner decision, 25 December 2026:** replace the two articles with the first Academy guides (T1, T2), on branch `growth/technical-fixes`.
+
+   **Done on the branch (25 Dec 2026):**
+   - `src/content/articles.ts`: the two articles replaced by "Body Language at the Lectern" (T1, from L09) and "Your Speaker Identity in Three Words" (T2, from L03). Research statements and sources are taken from those lessons' own reference lists; the examples are labelled as illustrative. The online-presence part of L09 and the hedging part of L03 are left out (Doctor Speaker Lab guides 13 and 06).
+   - The planned-topics list on the journal page now shows Academy topics only, and its lead says "Topics planned by the Academy editorial team" (it said the articles were being written).
+   - The journal page description no longer names conference presentations or English communication.
+   - **Status:** draft text. It needs Owner approval before any merge into `main`. The publication date (25 Dec 2026) must be set to the real date at publication.
 2. **Course-intent searches** (for example "public speaking course for doctors") will be contested by both brands' programme pages. This cannot be avoided while both sell a course. Each programme page should lead with its own angle: Doctor Speaker Lab with pronunciation and everyday practice, the Academy with presence, media and leadership.
 
 ### Effect on the documents
@@ -101,3 +107,8 @@ The following are rebuilt for the topic split:
 - the advertising themes.
 
 After the approval of P1–P3, the conditions "only if approved" were removed from these documents.
+
+## Found on 25 December 2026 (not fixed)
+
+- **Unknown journal addresses answer 200:** `/blog/<any unknown slug>` returns status 200 with a "not found" page marked `noindex`, instead of 404. Other unknown addresses (for example `/does-not-exist`) return 404. Existing behaviour, not caused by the article change. Likely cause: the page is streamed (Cache Components with Partial Prefetching), so the status is sent before `notFound()` runs. `noindex` keeps such pages out of search results; a real 404 is still better. Needs a separate technical decision.
+- **Article call to action:** under each article the site shows "Practise these skills with structure and feedback." Whether "feedback" fits the self-service course without AI at launch belongs to the G-01 wording review.

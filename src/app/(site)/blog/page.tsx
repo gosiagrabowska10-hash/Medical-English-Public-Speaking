@@ -9,7 +9,7 @@ import { formatDate } from "@/lib/format";
 export const metadata = pageMetadata({
   title: "Journal — Medical Public Speaking Insights",
   description:
-    "Practical articles on medical public speaking, conference presentations, English communication for doctors, medical storytelling and media communication.",
+    "Practical articles for clinicians and researchers who speak in public: presence at the lectern, speaker development, medical storytelling, media communication and leadership.",
   path: "/blog",
 });
 
@@ -48,7 +48,7 @@ export default function BlogPage() {
       </Section>
       <Section>
         <Container>
-          <SectionHeader eyebrow="Forthcoming" title="In preparation." lead="Articles currently being written by the Academy editorial team." />
+          <SectionHeader eyebrow="Forthcoming" title="In preparation." lead="Topics planned by the Academy editorial team." />
           <ul className="mt-12 grid gap-px overflow-hidden rounded-sm bg-stone-deep/70 md:grid-cols-2 lg:grid-cols-3">
             {forthcoming.map((f) => (
               <li key={f.title} className="bg-ivory p-7">
